@@ -85,7 +85,7 @@
                 <activeByDefault>false</activeByDefault>
             </activation>
             <properties>
-                <causeway.version>4.0.0-M3-SNAPSHOT.20261124-1512-79f338f0</causeway.version>
+                <causeway.version>4.0.0-M3-SNAPSHOT.20261216-1256-c52f13fe</causeway.version>
             </properties>
             <repositories>
                 <repository>
